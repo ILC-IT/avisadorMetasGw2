@@ -137,6 +137,12 @@ const eventosOriginales = [
     puntoRuta: "[&BCcMAAA=]"
   },
   {
+    nombre: "Drakkar",
+    expansiones: ["IBS"],
+    horarios: ["01:05", "03:05", "05:05", "07:05", "09:05", "11:05", "13:05", "15:05", "17:05", "19:05", "21:05", "23:05"],
+    puntoRuta: "[&BDkMAAA=]"
+  },
+  {
     nombre: "Seitung Province",
     expansiones: ["EoD"],
     horarios: ["01:30", "03:30", "05:30", "07:30", "09:30", "11:30", "13:30", "15:30", "17:30", "19:30", "21:30", "23:30"],
@@ -209,7 +215,7 @@ const eventosOriginales = [
     puntoRuta: "[&BPwPAAA=]"
   },
   {
-    nombre: "Leyspring Hollows;",
+    nombre: "Leyspring Hollows",
     expansiones: ["VoE"],
     horarios: ["1:00", "4:00", "7:00", "10:00", "13:00", "16:00", "19:00", "22:00"],
     puntoRuta: "[&BDYQAAA=]"
