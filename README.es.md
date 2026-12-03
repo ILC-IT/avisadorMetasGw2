@@ -23,7 +23,9 @@ Ir a **localhost:puerto** y seleccionar metas y horas.
 
 # Imágenes
 Interfaz:
+
 ![Notificador_UI](./assets/images/notifier.png "UI")
 
 Notificación de ejemplo:
+
 ![Notificacion](./assets/images/notification.png "Notificación")

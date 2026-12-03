@@ -23,7 +23,9 @@ Go to **localhost:port** and select the metas and timers.
 
 # Images
 UI:
+
 ![Notifier_UI](./assets/images/notifier.png "UI")
 
 Notification example:
+
 ![Notification](./assets/images/notification.png "Notification")
