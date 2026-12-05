@@ -1,6 +1,6 @@
 module.exports = {
     apps: [{
-        name: 'AvisadorMetasGW2',
+        name: 'gw2-metas-notifier',
         script: './server.js',
         watch: true,
         ignore_watch: [

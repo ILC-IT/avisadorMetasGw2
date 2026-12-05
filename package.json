@@ -1,6 +1,6 @@
 {
-  "name": "avisadormetasgw2",
-  "version": "1.0.0",
+  "name": "gw2-metas-notifier",
+  "version": "1.2.0",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -11,8 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "axios": "^1.13.2",
-    "body-parser": "^2.2.0",
-    "express": "^5.1.0"
+    "axios": "^1.7.9",
+    "express": "^4.21.2"
   }
 }
